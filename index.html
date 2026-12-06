@@ -52,7 +52,7 @@
   .page{
     position:fixed;inset:0;z-index:1;
     display:flex;flex-direction:column;align-items:center;justify-content:center;
-    padding:24px 20px 30px;
+    padding:24px 20px 160px;
     overflow-y:auto;
     opacity:0;visibility:hidden;transform:translateX(40px);
     transition:opacity .6s ease,transform .6s ease,visibility .6s;
@@ -86,7 +86,7 @@
     transition:transform .3s;
   }
   .photo:hover{transform:scale(1.02) rotate(-1deg)}
-  .photo img{width:100%;height:100%;object-fit:cover;display:none}
+    .photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:none}
   .photo.filled{border:6px solid #fff}
   .photo.filled img{display:block}
   .photo.filled .ph{display:none}
