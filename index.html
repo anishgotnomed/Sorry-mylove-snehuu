@@ -100,6 +100,7 @@
   }
   .gallery figure{display:flex;flex-direction:column;gap:8px}
   .gallery .photo{aspect-ratio:3/4;width:100%}
+  .gallery figure:nth-child(1) img,.gallery figure:nth-child(2) img{object-position:center 90%}
   .gallery figcaption{font-size:.9rem;color:var(--pink-dark);font-weight:600}
   @media(min-width:640px){
     .gallery{grid-template-columns:repeat(4,1fr)}
